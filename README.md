@@ -2,6 +2,14 @@
 
 Real-time integration between the third-party `teleop_xr` VR/IK system and a 14-DOF OpenArm platform using DaMiao MIT CAN control frames.
 
+## Demo
+
+![OpenArm VR teleoperation demo](assets/openarm-vr-demo.gif)
+
+[Watch the full demo](assets/openarm-vr-demo.mp4)
+
+**My contribution:** the real-time integration layer from third-party IK targets to filtered, rate-limited, safety-monitored motor commands on the physical robot.
+
 ## Contribution
 
 This project focuses on the integration layer:

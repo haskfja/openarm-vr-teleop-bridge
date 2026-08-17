@@ -10,6 +10,7 @@ log/
 .ruff_cache/
 *.csv
 *.mp4
+!assets/*.mp4
 *.zip
 *.tar.xz
 .env
