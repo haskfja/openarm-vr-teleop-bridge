@@ -1,0 +1,2 @@
+numpy
+python-can>=4.6
