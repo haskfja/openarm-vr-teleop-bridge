@@ -6,7 +6,9 @@ Real-time integration between the third-party `teleop_xr` VR/IK system and a 14-
 
 [![OpenArm bimanual object-manipulation demo](assets/openarm-bimanual-object-manipulation.gif)](assets/openarm-bimanual-object-manipulation.mp4)
 
-[Watch the full bimanual object-manipulation demo](assets/openarm-bimanual-object-manipulation.mp4)
+The animated preview and the linked MP4 both show the complete 21-second demonstration.
+
+[Watch the full bimanual object-manipulation MP4](assets/openarm-bimanual-object-manipulation.mp4)
 
 <details>
 <summary>View the previous wide-angle VR teleoperation demo</summary>
