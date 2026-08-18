@@ -4,11 +4,18 @@ Real-time integration between the third-party `teleop_xr` VR/IK system and a 14-
 
 ## Demo
 
-![OpenArm VR teleoperation demo](assets/openarm-vr-demo.gif)
+[![OpenArm bimanual object-manipulation demo](assets/openarm-bimanual-object-manipulation.gif)](assets/openarm-bimanual-object-manipulation.mp4)
 
-[Watch the full demo](assets/openarm-vr-demo.mp4)
+[Watch the full bimanual object-manipulation demo](assets/openarm-bimanual-object-manipulation.mp4)
 
-[Watch an additional overhead bimanual object-manipulation demo](assets/openarm-bimanual-object-manipulation.mp4)
+<details>
+<summary>View the previous wide-angle VR teleoperation demo</summary>
+
+![Previous OpenArm VR teleoperation demo](assets/openarm-vr-demo.gif)
+
+[Watch the previous full demo](assets/openarm-vr-demo.mp4)
+
+</details>
 
 **My contribution:** the real-time integration layer from third-party IK targets to filtered, rate-limited, safety-monitored motor commands on the physical robot.
 
